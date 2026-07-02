@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teams</title>
+</head>
+<body>
+
+<h1>Teams</h1>
+
+<ul>
+    {% for team in teams %}
+        <li>
+            <b>{{ team.name }}</b> - {{ team.description }}
+        </li>
+    {% empty %}
+        <li>No teams found</li>
+    {% endfor %}
+</ul>
+
+<a href="{% url 'home' %}">Back to Home</a>
+</body>
+</html>
